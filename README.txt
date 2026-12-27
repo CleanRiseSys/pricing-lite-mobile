@@ -1,0 +1,2 @@
+Pricing Lite V2
+Extract all files together. Open index.html to test calculations and saved inputs. For installation and offline caching, serve the entire folder over HTTPS or localhost; opening a local file is not sufficient. On Android Chrome use Install app or browser menu. On iPhone Safari use Share > Add to Home Screen. Load online first, then test airplane mode. Pro purchase link is pending. No public hosting has been configured.
